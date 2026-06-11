@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silent Emotions 🌙</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  background: black;
+}
+
+/* 🌙 SLIDES */
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background-size: cover;
+  background-position: center;
+}
+
+.slide.active {
+  display: flex;
+}
+
+/* 🌫️ DARK OVERLAY */
+.overlay {
+  background: rgba(0,0,0,0.55);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 80%;
+}
+
+/* 🔘 BUTTON */
+button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 18px;
+  border: none;
+  background: white;
+  color: black;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+/* 📱 TEXT */
+h1 {
+  font-size: 22px;
+}
+
+p {
+  font-size: 15px;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌿 EMOTIONAL PAGES (PINTEREST STYLE IMAGES) -->
+
+<div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1520975958225-0b4d3c5f7c3b')">
+  <div class="overlay">
+    <h1>🌙 Silent Nights</h1>
+    <p>Sometimes silence says everything I can’t explain...</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee')">
+  <div class="overlay">
+    <h1>🌧️ Heavy Heart</h1>
+    <p>Not every smile means happiness inside.</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e')">
+  <div class="overlay">
+    <h1>🖤 Alone But Strong</h1>
+    <p>Being alone taught me how to survive everything.</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470')">
+  <div class="overlay">
+    <h1>🌄 Waiting</h1>
+    <p>Waiting for something I don’t even know...</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b')">
+  <div class="overlay">
+    <h1>🌌 Lost Thoughts</h1>
+    <p>My mind goes places my words never reach.</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1493244040629-496f6d136cc3')">
+  <div class="overlay">
+    <h1>🌿 Peace</h1>
+    <p>Somewhere between chaos and calm… I exist.</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1519681393784-d120267933ba')">
+  <div class="overlay">
+    <h1>💭 Unspoken Words</h1>
+    <p>There are so many things I never said...</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1504198458649-3128b932f49b')">
+  <div class="overlay">
+    <h1>🌙 Empty Feelings</h1>
+    <p>Not sad… just not okay sometimes.</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e')">
+  <div class="overlay">
+    <h1>🌊 Emotional Waves</h1>
+    <p>Feelings come and go like tides...</p>
+  </div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1502082553048-f009c37129b9')">
+  <div class="overlay">
+    <h1>🌌 The End…</h1>
+    <p>But emotions never really end...</p>
+  </div>
+</div>
+
+<!-- 🔘 BUTTON -->
+<button onclick="nextSlide()">Next ➡️</button>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function nextSlide() {
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+}
+</script>
+
+</body>
+</html>
